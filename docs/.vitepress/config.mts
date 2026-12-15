@@ -1,6 +1,7 @@
 import { defineConfig } from 'vitepress'
 
-const base = process.env.DOCS_BASE || '/Evo-doc/'
+// 与 GitHub Pages 项目页仓库名严格一致（小写）；绑定自定义域名或子路径时用 DOCS_BASE 环境变量覆盖
+const base = process.env.DOCS_BASE || '/evo-doc/'
 
 export default defineConfig({
   lang: 'zh-CN',
@@ -74,7 +75,7 @@ export default defineConfig({
     ],
 
     editLink: {
-      pattern: 'https://github.com/Evo-Apex/Evo-doc/edit/main/docs/:path',
+      pattern: 'https://github.com/Evo-Apex/evo-doc/edit/main/docs/:path',
       text: '在 GitHub 上编辑此页',
     },
 

@@ -36,6 +36,8 @@ jobs:
         run: npm ci
 
       - name: 构建文档
+        # base 路径在 config.mts 中默认 /evo-doc/（对应 Pages 项目页）；
+        # 若以后绑定自定义域名或子路径，在此处加 env: DOCS_BASE: /xxx/ 覆盖
         run: npm run docs:build
 
       - name: 上传 Pages 产物
